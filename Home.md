@@ -11,4 +11,4 @@
 - [User Story](https://github.com/spring-toy-project-2023/karrot-market/wiki/user-story)
 
 ## 당근마켓 ERD 
-- 
+- https://www.erdcloud.com/d/2mDmcrHWY3CqW4Rrp
