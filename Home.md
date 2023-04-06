@@ -12,3 +12,6 @@
 
 ## 당근마켓 ERD 
 - https://www.erdcloud.com/d/2mDmcrHWY3CqW4Rrp
+
+## 할것
+- 도커 이용 더미 데이터 생성 (메인 App 실행 후 테스트 해볼 수 있게)
