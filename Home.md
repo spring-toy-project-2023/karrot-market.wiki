@@ -8,7 +8,8 @@
 - [테스트 코드](https://github.com/spring-toy-project-2023/karrot-market/wiki/test-code-convention)
 
 ## 구현할 기능 정리
-- [User Story](https://github.com/spring-toy-project-2023/karrot-market/wiki/user-story)
+- [User Story 1차](https://github.com/spring-toy-project-2023/karrot-market/wiki/user-story)
+- [User Story 2차](https://github.com/spring-toy-project-2023/karrot-market/wiki/user-story2)
 
 ## 당근마켓 ERD 
 - https://www.erdcloud.com/d/2mDmcrHWY3CqW4Rrp
