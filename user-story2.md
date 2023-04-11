@@ -2,7 +2,7 @@
 
 
 
-# Controller Architecture
+# Controller Structure
 
 - UserController
   - Search 02:
