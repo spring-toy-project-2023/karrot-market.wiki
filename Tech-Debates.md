@@ -30,10 +30,7 @@
   - 다만 아래 실험을 보면, 시나리오별로(읽기쓰기 비율 등) mongodb가 rdb에 비교해서 성능면에서 월등하지는 않은 것 같음
   - 데이터가 어떤 비율로 읽기/쓰기되고, 확장이 필요한지, 데이터 패러다임이 필요한지 등 고려해야할듯
   - https://devm.io/databases/evaluating-nosql-performance-which-database-is-right-for-your-data-107481
-- 알림모듈을 어떻게 구성해야좋을까
-
-
-  
+    
 ## ID값에 관해서
 - 사용자/상품 아이디 bigint > binary(16) uuid 
   - 유출되더라도 **다음 값을 유추하기 어려움**
