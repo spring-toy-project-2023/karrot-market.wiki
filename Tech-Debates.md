@@ -60,3 +60,7 @@ public class User {
 - application.yml에서 spring.profiles를 prod, dev, local로 구분해서 만들 수 있다.
 - test루트 아래에 별도 yml을 만들 수도 있다.
 - [.yml파일 local,dev,prod 환경 분리하기](https://velog.io/@rnqhstlr2297/.yml%ED%8C%8C%EC%9D%BC-localdevprod-%ED%99%98%EA%B2%BD-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)
+
+### 테스트코드는 실DB에서 롤백으로? 인메모리 DB로?
+- 실DB + 롤백으로 했을 경우 장점
+- 인메모리 DB로 했을 경우 장점
