@@ -1,6 +1,6 @@
 > 기술적으로 토론하거나 고민한 내용들
 
-## DB 선택
+## DB 선택 1차 (ORM관련)
 - 다음 세 가지 중에 JPA를 채택했다.
   - JDBCTemplate : 가장 자유롭지만, 인수가 모두 ?로 표기되서 수가 많아지면 헷갈린다.
   - Mybatis : 동적쿼리/복잡한 쿼리를 작성할때 유용하지만, 특정 DB에 종속적이다.
@@ -22,5 +22,27 @@
   - 모두 소문자, 대소문자를 구분하지 않는다.
   - 구분이 필요할때는 하이픈`-`을 사용한다(언더바`_`는 폰트나 상황에 따라 안보일 수 있다)
 
+## DB선택 2차 (알림관련)
 
+
+
+
+## ID값에 관해서
+- 사용자/상품 아이디 bigint > binary(16) uuid 
+  - 유출되더라도 **다음 값을 유추하기 어려움**
+  - **여러 시스템에 걸쳐서 유일한 값**을 보장함 (좀더 꼼꼼히 하자면, 날짜값을 시드로 전달할 수도 있음)
+  - JPA에서는 아래와 같이 사용
+    - 원래 UUID는 하이픈 포함 36글자인데, 용량 고려해서 BINARY(16)으로 변환해서 사용
+```java
+@Entity
+public class User {
+    @Id @GeneratedValue(generator = "uuid2")
+    @GenericGenerator(name="uuid2", strategy = "uuid2")
+    @Column(columnDefinition = "BINARY(16)")
+    private UUID userSeq;
+    private String userId;
+    
+    ...
+ }
+```
 
