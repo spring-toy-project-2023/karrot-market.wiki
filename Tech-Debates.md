@@ -26,9 +26,13 @@
   - 쓰기 속도는 nosql이 빠르다(스키마를 검사하는 로직이 없기 때문) 로깅에 적합
   - 읽기 속도는 sql이 빠르다(인덱싱을 잘 해두면) 대량의 데이터를 읽는 데 적합
   - https://www.sentinelone.com/blog/sql-vs-nosql-performance/
-  - nosql은 수평(노드추가)/수직확장(장비업그레이드)에 유연함
-  - 데이터가 어떤 비율로 읽기/쓰기되고, 확장이 필요한지, 데이터 패러다임이 필요한지 등 고려해야할듯
+- nosql은 수평(노드추가)/수직확장(장비업그레이드)에 유연함
+- 데이터가 어떤 비율로 읽기/쓰기되고, 확장이 필요한지, 데이터 패러다임이 필요한지 등 고려해야할듯
+- mongodb 자체가 다른 nosql에 비교해서 성능이 월등히 좋은것은 아닌것 같음
+- 다만 커뮤니티도 잘 되어있고 예제나 문서화가 잘되어있으니 진입장벽이 낮은것 같음
   - https://devm.io/databases/evaluating-nosql-performance-which-database-is-right-for-your-data-107481
+  - https://velog.io/@park2348190/%EB%85%BC%EB%AC%B8%EB%B2%88%EC%97%AD-SQL-vs-NoSQL-A-Performance-Comparison
+
     
 ## ID값에 관해서
 - 사용자/상품 아이디 bigint > binary(16) uuid 
