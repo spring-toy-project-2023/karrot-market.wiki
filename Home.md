@@ -12,7 +12,8 @@
 - [User Story 2차](https://github.com/spring-toy-project-2023/karrot-market/wiki/user-story2)
 
 ## 당근마켓 ERD 
-- https://www.erdcloud.com/d/2mDmcrHWY3CqW4Rrp
+- 예제 https://www.erdcloud.com/d/2mDmcrHWY3CqW4Rrp
+- 우리가 만든것 https://www.erdcloud.com/d/W44hRXFbjM85mCjo9
 
 ## 할것
 - 도커 이용 더미 데이터 생성 (메인 App 실행 후 테스트 해볼 수 있게)
