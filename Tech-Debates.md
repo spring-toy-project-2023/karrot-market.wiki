@@ -27,7 +27,6 @@
   - 읽기 속도는 sql이 빠르다(인덱싱을 잘 해두면) 대량의 데이터를 읽는 데 적합
   - https://www.sentinelone.com/blog/sql-vs-nosql-performance/
   - nosql은 수평(노드추가)/수직확장(장비업그레이드)에 유연함
-  - 다만 아래 실험을 보면, 시나리오별로(읽기쓰기 비율 등) mongodb가 rdb에 비교해서 성능면에서 월등하지는 않은 것 같음
   - 데이터가 어떤 비율로 읽기/쓰기되고, 확장이 필요한지, 데이터 패러다임이 필요한지 등 고려해야할듯
   - https://devm.io/databases/evaluating-nosql-performance-which-database-is-right-for-your-data-107481
     
