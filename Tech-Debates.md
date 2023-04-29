@@ -72,8 +72,20 @@ public class User {
 - PR은 squash(=여러 커밋을 하나로 rebase)해서 커밋 메시지는 하나만 남기기
 - 커밋들의 부모가 하나인 경우, intelliJ에서 커밋들을 일괄로 선택하고 squash
 - 커밋들 부모가 여러개인 경우, [이 블로그](https://jjjayyy.tistory.com/56) 참고해서 rebase
-  - 예시) 로컬 개발용 브랜치에서 개발중, 메인 브랜치에서 이슈대응을 위해 새 브랜치를 따고 서로 합침
-
+- 워크플로우
+  - "로컬에서 rebase하고, 원격지에서 merge한다."
+  - "로컬에서 `feature > dev > main` 순서를 지켜 rebase한다."
+  - "원격지로 push할때는 이슈명으로 새 브랜치를 딴다."
+  - main
+    - origin과 비교해서 변경사항이 없는 경우
+    - 개발한 내역을 commit하고 squash한다. 
+    - 이슈명으로 새 브랜치를 딴 후 깃헙에 push한다. 
+    - PR생성후 리뷰 받아서 merge
+  - dev
+    - origin이 변경되었는데, 로컬에도 push하지 않은 변경사항이 있다. 그런데 로컬 변경사항 push 전 새로운걸 개발해야 하는 경우.
+    - 먼저 origin에서 새 이슈 브랜치를 따고 개발을 진행한다. 개발이 완료되면 origin에 rebase하고 squash해서 커밋을 정리한다.
+    - 이전에 개발하던 dev브랜치는 이어서 origin에 rebase하고 squash해서 커밋을 정리한다.
+  
 ### 파일저장
 - DB 대신 NAS스토리지에 저장하고, DB에는 스토리지 경로를 저장해둔다
 - 관리하기 용이하게, 파일경로를 파일종류/사용자ID/상품ID로 표준화한다
